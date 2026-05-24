@@ -1,0 +1,216 @@
+{
+  "tasks": [
+    {
+      "id": "fdb80959-a566-4b25-a7d7-21ad330ab41a",
+      "kind": "medication",
+      "instruction_text": "Tab. Dolo 650 1 tablet TDPC",
+      "status": "completed",
+      "created_at": "2026-05-24T04:33:46.302477Z",
+      "responded_at": "2026-05-24T04:33:50.399072Z",
+      "patient_status": "taken",
+      "temperature_f": null
+    },
+    {
+      "id": "fd33f714-f8bd-4903-87df-7138fb3d49ec",
+      "kind": "temperature",
+      "instruction_text": "Record Temperature (\u00b0F)",
+      "status": "completed",
+      "created_at": "2026-05-24T04:33:53.864985Z",
+      "responded_at": "2026-05-24T04:34:00.924938Z",
+      "patient_status": null,
+      "temperature_f": 98.6
+    },
+    {
+      "id": "4096a7cf-0e14-458a-8d37-d29ab6580f5e",
+      "kind": "temperature",
+      "instruction_text": "Record Temperature (\u00b0F)",
+      "status": "completed",
+      "created_at": "2026-05-24T04:40:24.597388Z",
+      "responded_at": "2026-05-24T04:40:29.268471Z",
+      "patient_status": null,
+      "temperature_f": 101.4
+    },
+    {
+      "id": "7b22a4c2-43db-44cd-ad12-7648be76f013",
+      "kind": "medication",
+      "instruction_text": "Tab. Dolo 650 1 tablet TDPC",
+      "status": "completed",
+      "created_at": "2026-05-24T04:42:39.327022Z",
+      "responded_at": "2026-05-24T04:42:45.575574Z",
+      "patient_status": "not_taken",
+      "temperature_f": null
+    },
+    {
+      "id": "38a5e342-e0c7-420e-8575-399192f85d9d",
+      "kind": "temperature",
+      "instruction_text": "Record Temperature (\u00b0F)",
+      "status": "completed",
+      "created_at": "2026-05-24T04:52:20.840532Z",
+      "responded_at": "2026-05-24T04:52:22.520545Z",
+      "patient_status": null,
+      "temperature_f": 98.6
+    },
+    {
+      "id": "5db8f781-7ef4-44ef-8075-ce7234e17e58",
+      "kind": "medication",
+      "instruction_text": "Tab. Dolo 650 1 tablet TDPC",
+      "status": "pending",
+      "created_at": "2026-05-24T04:52:24.464937Z",
+      "responded_at": null,
+      "patient_status": null,
+      "temperature_f": null
+    },
+    {
+      "id": "791ce581-adaf-4aab-ab6a-8c5126f3e0b5",
+      "kind": "medication",
+      "instruction_text": "Tab. Dolo 650 1 tablet TDPC",
+      "status": "pending",
+      "created_at": "2026-05-24T04:52:26.591228Z",
+      "responded_at": null,
+      "patient_status": null,
+      "temperature_f": null
+    }
+  ],
+  "events": [
+    {
+      "id": "2a251a0f-9f46-42e5-9eb6-06bcab76f779",
+      "kind": "instruction",
+      "task_id": "fdb80959-a566-4b25-a7d7-21ad330ab41a",
+      "timestamp": "2026-05-24T04:33:46.302477Z",
+      "title": "Instruction created",
+      "description": "Tab. Dolo 650 1 tablet TDPC",
+      "severity": "normal",
+      "actor": "doctor"
+    },
+    {
+      "id": "11baee95-9056-43a6-b700-73e2ae908767",
+      "kind": "patient_response",
+      "task_id": "fdb80959-a566-4b25-a7d7-21ad330ab41a",
+      "timestamp": "2026-05-24T04:33:50.399072Z",
+      "title": "Patient updated medication task",
+      "description": "Task marked as taken",
+      "severity": "normal",
+      "actor": "patient"
+    },
+    {
+      "id": "80bb8789-7cfd-46a8-b7d5-ab158f27c882",
+      "kind": "instruction",
+      "task_id": "fd33f714-f8bd-4903-87df-7138fb3d49ec",
+      "timestamp": "2026-05-24T04:33:53.864985Z",
+      "title": "Instruction created",
+      "description": "Record Temperature (\u00b0F)",
+      "severity": "normal",
+      "actor": "doctor"
+    },
+    {
+      "id": "804db89c-9725-486b-a943-b3a6bed54628",
+      "kind": "patient_response",
+      "task_id": "fd33f714-f8bd-4903-87df-7138fb3d49ec",
+      "timestamp": "2026-05-24T04:34:00.924938Z",
+      "title": "Temperature recorded",
+      "description": "Temperature recorded: 98.6\u00b0F",
+      "severity": "normal",
+      "actor": "patient"
+    },
+    {
+      "id": "b7ef1d2c-6eee-4c4a-85f7-21098d305f0e",
+      "kind": "instruction",
+      "task_id": "4096a7cf-0e14-458a-8d37-d29ab6580f5e",
+      "timestamp": "2026-05-24T04:40:24.597388Z",
+      "title": "Instruction created",
+      "description": "Record Temperature (\u00b0F)",
+      "severity": "normal",
+      "actor": "doctor"
+    },
+    {
+      "id": "ba014f13-e24d-4a3c-b2e1-bfcad4934e6e",
+      "kind": "patient_response",
+      "task_id": "4096a7cf-0e14-458a-8d37-d29ab6580f5e",
+      "timestamp": "2026-05-24T04:40:29.268471Z",
+      "title": "Temperature recorded",
+      "description": "Temperature recorded: 101.4\u00b0F",
+      "severity": "normal",
+      "actor": "patient"
+    },
+    {
+      "id": "2d468dc6-3f6b-4094-9aff-51ceade53a3b",
+      "kind": "alert",
+      "task_id": "4096a7cf-0e14-458a-8d37-d29ab6580f5e",
+      "timestamp": "2026-05-24T04:40:29.268471Z",
+      "title": "Alert triggered",
+      "description": "High temperature",
+      "severity": "warning",
+      "actor": "system"
+    },
+    {
+      "id": "b8d13d49-95f3-4c83-8bac-966be9054ea3",
+      "kind": "instruction",
+      "task_id": "7b22a4c2-43db-44cd-ad12-7648be76f013",
+      "timestamp": "2026-05-24T04:42:39.327022Z",
+      "title": "Instruction created",
+      "description": "Tab. Dolo 650 1 tablet TDPC",
+      "severity": "normal",
+      "actor": "doctor"
+    },
+    {
+      "id": "c6c37848-014d-4c6d-909e-30496a4c77d5",
+      "kind": "patient_response",
+      "task_id": "7b22a4c2-43db-44cd-ad12-7648be76f013",
+      "timestamp": "2026-05-24T04:42:45.575574Z",
+      "title": "Patient updated medication task",
+      "description": "Task marked as not taken",
+      "severity": "normal",
+      "actor": "patient"
+    },
+    {
+      "id": "f9d3bfb1-0d9e-4527-af20-7b2dc4108af8",
+      "kind": "alert",
+      "task_id": "7b22a4c2-43db-44cd-ad12-7648be76f013",
+      "timestamp": "2026-05-24T04:42:45.575574Z",
+      "title": "Alert triggered",
+      "description": "Medication not taken",
+      "severity": "warning",
+      "actor": "system"
+    },
+    {
+      "id": "8a90a5e3-8812-4e1c-afbd-730229580c00",
+      "kind": "instruction",
+      "task_id": "38a5e342-e0c7-420e-8575-399192f85d9d",
+      "timestamp": "2026-05-24T04:52:20.840532Z",
+      "title": "Instruction created",
+      "description": "Record Temperature (\u00b0F)",
+      "severity": "normal",
+      "actor": "doctor"
+    },
+    {
+      "id": "32353425-9771-4d45-8ead-222846a3e449",
+      "kind": "patient_response",
+      "task_id": "38a5e342-e0c7-420e-8575-399192f85d9d",
+      "timestamp": "2026-05-24T04:52:22.520545Z",
+      "title": "Temperature recorded",
+      "description": "Temperature recorded: 98.6\u00b0F",
+      "severity": "normal",
+      "actor": "patient"
+    },
+    {
+      "id": "4b5f1d74-2739-434d-82f5-5ca2360cf38e",
+      "kind": "instruction",
+      "task_id": "5db8f781-7ef4-44ef-8075-ce7234e17e58",
+      "timestamp": "2026-05-24T04:52:24.464937Z",
+      "title": "Instruction created",
+      "description": "Tab. Dolo 650 1 tablet TDPC",
+      "severity": "normal",
+      "actor": "doctor"
+    },
+    {
+      "id": "a7c517ca-aacc-4977-a65c-24efc823cb95",
+      "kind": "instruction",
+      "task_id": "791ce581-adaf-4aab-ab6a-8c5126f3e0b5",
+      "timestamp": "2026-05-24T04:52:26.591228Z",
+      "title": "Instruction created",
+      "description": "Tab. Dolo 650 1 tablet TDPC",
+      "severity": "normal",
+      "actor": "doctor"
+    }
+  ]
+}
